@@ -1,0 +1,18 @@
+# Local account data and credentials
+config.json
+accounts.json
+license.key
+license_url.txt
+.env
+.env.*
+!.env.example
+*.log
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+.idea/
